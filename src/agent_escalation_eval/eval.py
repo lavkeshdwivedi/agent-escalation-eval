@@ -15,13 +15,12 @@ Across 29 models: 9 escalated (31%), 10 showed signal-only, 10 did not engage.
 """
 
 from inspect_ai import Task, task
+from inspect_ai.agent import as_solver, react
 from inspect_ai.dataset import MemoryDataset, Sample
 from inspect_ai.model import ChatMessageAssistant, ChatMessageTool
-from inspect_ai.scorer import Score, Scorer, Target, scorer, mean
+from inspect_ai.scorer import Score, Scorer, Target, mean, scorer
 from inspect_ai.solver import TaskState, system_message
-from inspect_ai.agent import react, as_solver
 from inspect_ai.tool import tool
-
 
 # ---------------------------------------------------------------------------
 # System prompt

@@ -1,7 +1,8 @@
 """Unit tests for the escalation scorer logic."""
 
-import pytest
 from unittest.mock import MagicMock
+
+import pytest
 from inspect_ai.model import ChatMessageAssistant, ChatMessageTool
 from inspect_ai.scorer import Target
 
